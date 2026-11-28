@@ -15,6 +15,10 @@ on:
       - "**.tfvars"
       - ".github/workflows/terraform.yml"
 
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   terraform:
     name: Terraform Checks
